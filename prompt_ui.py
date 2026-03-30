@@ -2,7 +2,7 @@
 from langchain_google_genai import ChatGoogleGenerativeAI
 from dotenv import load_dotenv
 import streamlit as st
-from langchain_core.prompts import PromptTemplate, load_prompt
+from langchain_core.prompts import load_prompt
 
 load_dotenv()
 model = ChatGoogleGenerativeAI(model='gemini-2.5-flash-lite')
